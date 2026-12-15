@@ -1,0 +1,32 @@
+# Contracts and results: never commit these
+input/
+output/
+*.pdf
+*.PDF
+*.zip
+*.docx
+*.md.bak
+
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded OCR models
+.mineru/
+models/
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+mineru.json
+
+# OS and editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
